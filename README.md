@@ -1,10 +1,10 @@
-# ForestNavigator WP6 · MAGNET Emulator
+# ForestNavigator WP6 · MAGNET Tables
 
-> **File Index:** [https://iiasa.github.io/forest-navigator-WP6_MAGNET_EMULATOR/](https://iiasa.github.io/forest-navigator-WP6_MAGNET_EMULATOR/)
-> **IIASA Accelerator Folder:** [WP6/MAGNET_EMULATOR on Accelerator](https://accelerator.iiasa.ac.at/projects/forest-navigator/file-explorer?folder=WP6/MAGNET_EMULATOR)
+> **File Index:** [https://iiasa.github.io/forest-navigator-WP6_MAGNET_Tables/](https://iiasa.github.io/forest-navigator-WP6_MAGNET_Tables/)
+> **IIASA Accelerator Folder:** [WP6 MAGNET Tables on Accelerator](https://accelerator.iiasa.ac.at/projects/forest-navigator/file-explorer?folder=WP6/MAGNET_EMULATOR)
 > **Direct CSV:** [`magnet_lookup.csv`](https://recon.iiasa.ac.at/forest-navigator/WP6/MAGNET_EMULATOR/magnet_lookup.csv)
 
-File index for the ForestNavigator Work Package 6 (WP6) MAGNET emulator lookup data hosted in the IIASA Accelerator (`WP6/MAGNET_EMULATOR`). `magnet_lookup.csv` is currently the only file in this folder and is linked directly from Accelerator rather than committed to this repository.
+File index for the ForestNavigator Work Package 6 (WP6) MAGNET Tables hosted in the IIASA Accelerator. `magnet_lookup.csv` is currently the only file in this folder and is linked directly from Accelerator rather than committed to this repository.
 
 ## Contents
 
