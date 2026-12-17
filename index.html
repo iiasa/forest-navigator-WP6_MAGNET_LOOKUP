@@ -6,9 +6,9 @@
     <meta name="theme-color" content="#173e32" />
     <meta
       name="description"
-      content="Browse, filter, preview and download the ForestNavigator WP6 MAGNET emulator lookup table (magnet_lookup.csv): 536 scenario combinations and 38 EU27 forest-sector indicators from 2020 to 2100."
+      content="File index for the ForestNavigator WP6 MAGNET emulator lookup dataset (magnet_lookup.csv) hosted on IIASA Accelerator."
     />
-    <title>ForestNavigator · WP6 MAGNET Emulator Data Catalogue</title>
+    <title>ForestNavigator · WP6 MAGNET Emulator</title>
     <link rel="icon" type="image/svg+xml" href="forestnavigator-logo.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,10 +17,9 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
-    <script src="catalogue.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to the catalogue</a>
+    <a class="skip-link" href="#main">Skip to files</a>
     <aside class="sidebar">
       <a
         class="brand"
@@ -35,7 +34,6 @@
           height="350"
       /></a>
       <div class="side-rule"></div>
-      <nav aria-label="Catalogue sections" id="theme-nav"></nav>
       <div class="resources">
         <p class="eyebrow">Documentation</p>
         <a
@@ -66,7 +64,7 @@
     </aside>
     <main id="main">
       <header class="topbar">
-        <div>DATA EXPLORER <span>/</span> WP6 · MAGNET EMULATOR</div>
+        <div>FILE INDEX <span>/</span> WP6 · MAGNET EMULATOR</div>
         <a
           href="https://accelerator.iiasa.ac.at/projects/forest-navigator/file-explorer?folder=WP6/MAGNET_EMULATOR"
           target="_blank"
@@ -126,158 +124,116 @@
           <circle cx="207" cy="170" r="4" fill="currentColor" />
         </svg>
         <div class="hero-index" aria-hidden="true">
-          WP6 · MAGNET EMULATOR<br />1 FILE · 536 SCENARIOS · 38 VARIABLES
+          WP6 · MAGNET EMULATOR<br />01 / FILE INDEX
         </div>
       </section>
-      <section class="collection-stats" aria-label="Collection overview">
-        <div><strong>1</strong><span>CSV file · 20,368 rows</span></div>
-        <div><strong>536</strong><span>Scenario combinations</span></div>
-        <div><strong>38</strong><span>Forest-sector variables</span></div>
+      <section class="collection-stats" aria-label="Archive overview">
+        <div><strong>1</strong><span>CSV file</span></div>
+        <div><strong>4.13 <small>MiB</small></strong><span>File size</span></div>
+        <div><strong>20,368</strong><span>Rows · 16 columns</span></div>
         <div><strong>2020–2100</strong><span>EU27 · 6 time steps</span></div>
       </section>
       <section class="catalog" aria-labelledby="catalog-title">
         <div class="catalog-heading">
-          <h2 id="catalog-title">Explore the archive</h2>
+          <h2 id="catalog-title">Files</h2>
           <span class="source-label">OPEN DATA · CSV</span>
         </div>
-        <fieldset class="version-switch" id="collection-switch">
-          <legend>Collection</legend>
-          <label class="segment"
-            ><input type="radio" name="collection" value="files" checked /><span
-              class="segment-card"
-              ><strong>Dataset files</strong
-              ><small>1 CSV file · WP6/MAGNET_EMULATOR archive</small></span
-            ></label
-          >
-          <label class="segment"
-            ><input type="radio" name="collection" value="variables" /><span
-              class="segment-card"
-              ><strong>Lookup variables</strong
-              ><small
-                >38 EU27 indicators · 536 scenarios · 2020–2100</small
-              ></span
-            ></label
-          >
-        </fieldset>
-        <div class="toolbar">
-          <label class="search"
-            ><svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.5"
-              aria-hidden="true"
-            >
-              <circle cx="10.5" cy="10.5" r="6.5" />
-              <path d="m16 16 5 5" /></svg
-            ><input
-              type="search"
-              id="search"
-              placeholder="Search files, columns or variables…"
-              aria-label="Search the catalogue"
-          /></label>
-          <fieldset class="sort" id="sort-group"></fieldset>
-        </div>
-        <div class="results-meta">
-          <span id="result-count" role="status" aria-live="polite"
-            >1 of 1 files</span
-          ><span
-            >Select an item to view details
-            <span aria-hidden="true">↘</span></span
-          >
-        </div>
         <div class="explorer">
-          <div class="file-list" id="file-list" aria-label="Catalogue items"></div>
-          <aside
-            class="detail-panel"
-            id="detail-panel"
-            aria-label="Selected item details"
-          ></aside>
-        </div>
-        <noscript
-          ><p>
-            Enable JavaScript to browse the catalogue. You can download
-            <a
-              href="https://recon.iiasa.ac.at/forest-navigator/WP6/MAGNET_EMULATOR/magnet_lookup.csv"
-              target="_blank"
-              rel="noopener"
-              >magnet_lookup.csv</a
-            >
-            directly or open the
-            <a
-              href="https://accelerator.iiasa.ac.at/projects/forest-navigator/file-explorer?folder=WP6/MAGNET_EMULATOR"
-              target="_blank"
-              rel="noopener"
-              >Accelerator folder</a
-            >.
-          </p></noscript
-        >
-      </section>
-      <dialog
-        id="table-modal"
-        class="table-modal"
-        aria-labelledby="modal-title"
-      >
-        <header class="modal-header">
-          <div class="modal-heading">
-            <h2 id="modal-title"></h2>
-            <div class="modal-meta">
-              <code id="modal-path" class="path-badge"></code>
-              <span id="modal-dims"></span>
+          <div class="file-list" aria-label="Files">
+            <div class="dataset selected">
+              <div class="file-row">
+                <span class="file-icon" aria-hidden="true">.csv</span>
+                <span class="file-copy">
+                  <span class="file-title">MAGNET emulator lookup table</span>
+                  <span class="file-description"
+                    >EU27 forest-sector MAGNET emulator lookup table
+                    (2020–2100).</span
+                  >
+                  <span class="file-tags"
+                    ><span>magnet_lookup.csv</span><span>20,368 rows</span
+                    ><span>16 cols</span><span>4.13 MiB</span></span
+                  >
+                </span>
+              </div>
+              <a
+                class="row-download"
+                href="https://recon.iiasa.ac.at/forest-navigator/WP6/MAGNET_EMULATOR/magnet_lookup.csv"
+                aria-label="Download magnet_lookup.csv"
+                title="Download CSV"
+                >↓</a
+              >
             </div>
           </div>
-          <div class="modal-actions">
-            <a id="modal-download" class="modal-download" href="#"
-              >Download CSV <span aria-hidden="true">↓</span></a
-            >
-            <button
-              type="button"
-              id="modal-close"
-              class="modal-close"
-              aria-label="Close table"
-            >
-              ×
-            </button>
-          </div>
-        </header>
-        <div class="modal-filters">
-          <label class="search modal-search"
-            ><svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.5"
-              aria-hidden="true"
-            >
-              <circle cx="10.5" cy="10.5" r="6.5" />
-              <path d="m16 16 5 5" /></svg
-            ><input
-              type="search"
-              id="modal-search"
-              placeholder="Filter rows…"
-              aria-label="Filter table rows"
-          /></label>
-          <select
-            id="modal-var-filter"
-            class="modal-select"
-            aria-label="Filter by variable"
-            hidden
-          ></select>
-          <span class="modal-count" id="modal-count" role="status"></span>
+          <aside class="detail-panel" aria-label="File details">
+            <div class="detail-top">
+              <div class="detail-label">
+                <span>WP6 · MAGNET EMULATOR</span
+                ><span class="format">CSV</span>
+              </div>
+              <h3>MAGNET emulator lookup table</h3>
+              <code class="filename">WP6/MAGNET_EMULATOR/magnet_lookup.csv</code>
+              <p class="detail-description">
+                MAGNET computable general equilibrium emulator lookup table for
+                the EU27 forest sector across 536 scenario combinations and 38
+                indicators from 2020 to 2100. This is currently the only file in
+                this folder.
+              </p>
+            </div>
+            <div class="detail-body">
+              <dl class="metadata">
+                <div>
+                  <dt>Format</dt>
+                  <dd>CSV (UTF-8)</dd>
+                </div>
+                <div>
+                  <dt>File size</dt>
+                  <dd>4.13 MiB (4,331,452 bytes)</dd>
+                </div>
+                <div>
+                  <dt>Dimensions</dt>
+                  <dd>20,368 rows × 16 cols</dd>
+                </div>
+                <div>
+                  <dt>Region</dt>
+                  <dd>EU27</dd>
+                </div>
+                <div>
+                  <dt>Sector</dt>
+                  <dd>Forest sector total</dd>
+                </div>
+                <div>
+                  <dt>Years</dt>
+                  <dd>2020, 2030, 2040, 2050, 2070, 2100</dd>
+                </div>
+              </dl>
+              <details class="detail-extra">
+                <summary>Columns (16)</summary>
+                <p>
+                  <code
+                    >Scenario, Region, Item, Variable, Unit, CNS, TEX, TRD, GHG,
+                    BIO, 2020, 2030, 2040, 2050, 2070, 2100</code
+                  >
+                </p>
+              </details>
+              <div class="detail-actions">
+                <a
+                  class="download-button"
+                  href="https://recon.iiasa.ac.at/forest-navigator/WP6/MAGNET_EMULATOR/magnet_lookup.csv"
+                  >Download magnet_lookup.csv <span aria-hidden="true">↓</span></a
+                >
+              </div>
+              <div class="detail-link-row">
+                <a
+                  href="https://accelerator.iiasa.ac.at/projects/forest-navigator/file-explorer?folder=WP6/MAGNET_EMULATOR"
+                  target="_blank"
+                  rel="noopener"
+                  >Open folder in Accelerator ↗</a
+                >
+              </div>
+            </div>
+          </aside>
         </div>
-        <div class="modal-table-wrap" id="modal-table-wrap" tabindex="0"></div>
-        <footer class="modal-footer" id="modal-footer" hidden>
-          <span id="modal-page-info"></span>
-          <div class="page-controls">
-            <button type="button" id="modal-prev" class="page-btn">
-              ← Previous
-            </button>
-            <button type="button" id="modal-next" class="page-btn">
-              Next →
-            </button>
-          </div>
-        </footer>
-      </dialog>
+      </section>
       <footer>
         <span
           >Forest Navigator <span class="footer-divider">/</span> WP6 · MAGNET
