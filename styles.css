@@ -463,24 +463,6 @@ h2 {
 .download-button span {
   font-size: 17px;
 }
-.detail-link-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px 12px;
-  margin-top: 16px;
-  font-size: 10px;
-  color: #8a9780;
-}
-.detail-link-row a {
-  color: #5c6c54;
-  font-size: 10px;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-.detail-link-row a:hover {
-  color: var(--ink);
-}
 footer {
   border-top: 1px solid var(--line);
   margin-top: 35px;
